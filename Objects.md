@@ -9,6 +9,7 @@ All things are, well, things. This defines some basic characteristics - size, de
 * description
 * size (height/width/depth/weight)
 * capacity (height/width/depth/weight)
+* contents
 
 living
 ------
