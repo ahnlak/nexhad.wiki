@@ -1,0 +1,1 @@
+Every action taken by a Living Thing requires a certain number of *Action Points* to complete. 
