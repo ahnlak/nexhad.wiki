@@ -5,5 +5,5 @@
 
 *Developers*
 * [[Ticks|Ticks]]
-* [[Action Points|Action Points]]
+* [[Objects|Objects]]
 * [[Map File Format|Map File Format]]
