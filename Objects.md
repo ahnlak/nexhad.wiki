@@ -8,8 +8,10 @@ All things are, well, things. This defines some basic characteristics - size, de
 * name
 * description
 * size (height/width/depth/weight)
+* location (x/y)
 * capacity (height/width/depth/weight)
 * contents
+* physical attributes - a list of generic features such as illumination, area hp/ap effects and suchlike
 
 living
 ------
