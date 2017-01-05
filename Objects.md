@@ -20,6 +20,8 @@ All living things are things, but they have additional characteristics. Hit poin
 * hp regeneration rate
 * action points
 * ap regeneration rate
+* movement speed
+* haste multiplier
 * STR / CON / STA / DEX
 
 sentient
