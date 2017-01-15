@@ -7,3 +7,4 @@
 * [[Ticks|Ticks]]
 * [[Objects|Objects]]
 * [[Map File Format|Map File Format]]
+* [[Type File Format|Type File Format]]
